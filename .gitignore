@@ -1,0 +1,43 @@
+# ─── SENSITIVE ENVIRONMENT VARIABLES (CRITICAL) ───
+.env
+.env.local
+.env.*
+*.env
+!.env.example
+
+# ─── PYTHON / BACKEND (Groq & LangChain Pipeline) ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.poetry/
+
+# ─── NODE / FRONTEND (React / Next.js Frameworks) ───
+node_modules/
+/dist
+/build
+.eslintcache
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ─── SYSTEM & IDE LOCAL CONFIGURATIONS ───
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

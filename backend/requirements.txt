@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-groq
+groq
+openai-whisper
+plotly
+pandas
+pdfplumber
+reportlab
+python-dotenv
+supabase
+sqlalchemy
+fastapi
+uvicorn[standard]
+python-multipart
